@@ -1,0 +1,5 @@
+@import "tailwindcss";
+.placeholder-color{
+    font-weight:300;
+    color:white;
+}
